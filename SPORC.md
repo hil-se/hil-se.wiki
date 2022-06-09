@@ -29,10 +29,12 @@ Spack greatly simplifies handling dependencies. The loading of a package with th
 
 The typical way of creating a job is to write a submission script. A submission script is a shell script, e.g. a Bash script, whose comments, if they are prefixed with SBATCH, are understood by Slurm as parameters describing resource requests and other submissions options. A list of basic sbatch commands can be found on our Slurm Basic Commands page. A complete list of sbatch commands is available in the Slurm sbatch documentation and the manual page for sbatch.
 
-Cancelling jobs
-     `scancel job_id[_array_id]`
-
 # Submitting a job
+`sbatch script.sh`
+
+# Cancelling jobs
+`scancel job_id[_array_id]`
+
 ## Using sinteractive
 * sinteractive allows a user to submit a job that can be interacted with while running.
 * In your terminal:    `sinteractive`     
