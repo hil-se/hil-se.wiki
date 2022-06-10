@@ -32,6 +32,9 @@ The typical way of creating a job is to write a submission script. A submission 
 # Submitting a job
 `sbatch script.sh`
 
+# Viewing jobs
+`squeue --user [USERNAME]`
+
 # Cancelling jobs
 `scancel job_id[_array_id]`
 
