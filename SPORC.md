@@ -36,7 +36,7 @@ The typical way of creating a job is to write a submission script. A submission 
 `squeue --user [USERNAME]`
 
 # Cancelling jobs
-`scancel job_id[_array_id]`
+`scancel [job_id]`
 
 ## Using sinteractive
 * sinteractive allows a user to submit a job that can be interacted with while running.
