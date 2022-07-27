@@ -1,6 +1,17 @@
 # Repo
 https://github.com/hil-se/SPORC
 
+# Cite this!!!
+```
+@misc{https://doi.org/10.34788/0s3g-qd15,
+doi = {10.34788/0S3G-QD15},
+url = {https://www.rit.edu/researchcomputing/},
+author = {{Rochester Institute of Technology}},
+title = {Research Computing Services},
+publisher = {Rochester Institute of Technology},
+year = {2019} }
+```
+
 # Mail Research Computing    
 * Mail rc-help@rit.edu and mention you are joining Dr. Zhe Yu’s team (account: loop and hilse)
 * They will send a ticket and give access.
